@@ -15,6 +15,6 @@ ddk_headers(
 ddk_headers(
     name = "mm_drivers_headers",
     hdrs = [":mm_drivers_configs",
-	"//vendor/qcom/opensource/monaco/mm-drivers/hw_fence:hw_fence_headers",
-	"//vendor/qcom/opensource/monaco/mm-drivers/sync_fence:sync_fence_uapi_headers"]
+	"//private/msm-google-modules/mm/hw_fence:hw_fence_headers",
+	"//private/msm-google-modules/mm/sync_fence:sync_fence_uapi_headers"]
 )
